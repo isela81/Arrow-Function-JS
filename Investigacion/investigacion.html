@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrow Function In JS</title>
+    <link rel="stylesheet" href="css/investigacion.css">
+</head>
+<body>
+    <div class="container">
+        <div class="item header">
+            <h1>Diferencias entre Function y Arrow Function</h1>
+        </div>
+
+        <div class="item sidebar">
+            <h1>Diferencias adicionales:</h1>
+            <p>Aunque ambas sirven para ejecutar bloques de código, tienen diferencias clave en su comportamiento y sintaxis:</p>
+            <h2>Sintaxis</h2>
+            <p>Las funciones tradicionales usan la palabra reservada Function. Las Arrow Functions usan la "flecha" => </p>
+            <h2>Hoisting</h2>
+            <p>Las funciones tradicionales declaradas con nombre pueden llamarse antes de aparecer en el código. Las Arrow Functions (al ser guardadas en variables como const) no existen hasta que el código llega a esa línea.</p>
+        </div>
+
+        <div class="item content">
+            <p>Entre algunas de las diferencias principales se encuentran:</p>
+
+            <h2>1. El objeto arguments</h2>
+
+            <h3>Function tradicional:</h3>
+            <p>Tienen acceso automático a un objeto llamado arguments, que contiene todods los parámetros que se le pasaron a la función, aunque no los hayamos definido.</p>
+            <h3>Arrow Function:</h3>
+            <p>No tiene el objeto arguments. Si necesitamos acceder a todos los parámetros, debemos usar el operador rest(ejemplo: (...args) => { ... }).</p>
+
+            <h2>2. Parámetros duplicados</h2>
+
+            <h3>Function tradicional:</h3>
+            <p>Cuando está en modo no estricto, permite definir funciones con parámetros que tengan el mismo nombre (ejemplo: Function suma(a, a) { ... }), aunque es una mala práctica.</p>
+            <h3>Arrow Function:</h3>
+            <p>No permite nombres de parámetros duplicados bajo ninguna situación; esto genera un error de sintaxis inmediatamente.</p>
+
+        </div>
+        <div class="item footer"></div>
+    </div>
+</body>
+</html>
